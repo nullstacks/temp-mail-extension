@@ -1,0 +1,49 @@
+.install-hero { padding: clamp(36px,7vw,85px) 0 0; text-align: center; }
+.install-hero .crumb { display: inline-flex; padding: 6px 12px; gap: 8px; align-items: center; border-radius: 999px; background: #eee5f4; font-size: 13px; font-weight: 700; }
+.crumb img { width: 22px; height: 22px; }
+.install-hero h1 { margin: 16px auto 0; max-width: 13ch; color: #292039; font-size: clamp(46px,8.7vw,104px); font-weight: 550; line-height: .91; letter-spacing: -.075em; text-wrap: balance; }
+.install-hero p { margin: 16px auto 0; color: #564861; font-size: clamp(16px,1.9vw,21px); line-height: 1.5; max-width: 38ch; }
+.install-hero .actions { margin-top: 18px; }
+.install-hero .guide-art { display: block; width: 100%; height: clamp(150px,21vw,250px); object-fit: cover; object-position: center 64%; border-radius: 24px; margin-top: clamp(24px,4.2vw,52px); }
+
+.guide-layout { display: grid; grid-template-columns: minmax(165px,.43fr) minmax(0,1.2fr); gap: clamp(21px,5vw,72px); margin-top: clamp(31px,7vw,82px); }
+.guide-toc { position: sticky; top: 18px; display: grid; gap: 0; align-self: start; border-radius: 15px; padding: 14px 17px; background: #eee6f4; font-weight: 650; }
+.guide-toc a { display: block; padding: 9px 2px; }
+.guide-toc a + a { border-top: 1px solid #dbcee6; }
+.guide-body { min-width: 0; }
+.guide-body section + section { margin-top: clamp(50px,7vw,89px); }
+.guide-body h2 { font-size: clamp(34px,4.9vw,60px); line-height: 1; font-weight: 560; letter-spacing: -.065em; }
+.guide-body h3 { font-size: 20px; font-weight: 750; letter-spacing: -.032em; }
+.guide-body p { margin-top: 7px; color: #51445f; line-height: 1.58; }
+.guide-body ol { display: grid; gap: 12px; margin: 20px 0 0; padding: 0; list-style: none; counter-reset: instructions; }
+.guide-body ol > li { display: grid; grid-template-columns: 38px minmax(0,1fr); gap: 2px 13px; padding: 16px; background: #f0e9f7; border-radius: 12px; counter-increment: instructions; }
+.guide-body ol > li:nth-child(2) { background: #f8eacf; }
+.guide-body ol > li:nth-child(3) { background: #e1efe6; }
+.guide-body ol > li::before { content: counter(instructions,decimal-leading-zero); grid-row: span 3; display: grid; place-items: center; height: 35px; border-radius: 8px; color: #473262; background: #ffffffa4; font: 700 14px ui-monospace,monospace; }
+.guide-body code { overflow-wrap: anywhere; }
+.browser-picker { display: flex; flex-wrap: wrap; gap: 7px; margin: 11px 0 5px; }
+.browser-picker button, .clipboard-action { min-height: 41px; border: 1px solid #a693b5; border-radius: 8px; padding: 0 10px; color: #402953; background: #fff9f4; font-size: 14px; font-weight: 720; }
+.browser-picker button { display: inline-flex; gap: 6px; align-items: center; }
+.browser-picker button img { width: 17px; height: 17px; }
+.browser-picker button[aria-pressed="true"], .clipboard-action:hover { background: #5b458d; border-color: #5b458d; color: white; }
+.browser-value { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.browser-value code { display: inline-block; margin: 3px 0; padding: 8px; border-radius: 6px; color: #3d2e56; background: #fff9f4; }
+.browser-value input { width: min(100%,15ch); padding: 8px; border: 1px solid #a693b5; font: 14px ui-monospace,monospace; }
+.guide-body details { padding-block: 12px; border-bottom: 1px solid #dcd2e5; }
+.guide-body summary { font-weight: 730; cursor: pointer; }
+.guide-body .back-links { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 17px; }
+.guide-footer { margin-top: clamp(46px,8vw,99px); border-top: 1px solid #ded5e1; }
+@media (max-width: 705px) {
+  .guide-layout { grid-template-columns: minmax(0,1fr); }
+  .guide-toc { position: static; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 3px 10px; }
+  .guide-toc a + a { border: 0; }
+}
+.top nav.guide-nav > a { display: inline-flex; }
+@media (max-width: 370px) {
+  .guide-nav > a:first-child { display: none !important; }
+}
+@supports (interpolate-size: allow-keywords) {
+  .guide-body details { interpolate-size: allow-keywords; }
+  .guide-body details::details-content { block-size: 0; overflow: clip; transition: block-size 180ms ease, content-visibility 180ms allow-discrete; }
+  .guide-body details[open]::details-content { block-size: auto; }
+}

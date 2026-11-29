@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9ee">
+  <meta name="description" content="Install TempMail from its GitHub release, load the unpacked extension in Chrome or Brave, and troubleshoot first launch and updates.">
+  <title>Install TempMail on Chrome or Brave</title>
+  <link rel="canonical" href="https://nullstacks.github.io/temp-mail-extension/install.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TempMail">
+  <meta property="og:title" content="Install TempMail on Chrome or Brave">
+  <meta property="og:description" content="Install TempMail from its GitHub release, load the unpacked extension in Chrome or Brave, and troubleshoot first launch and updates.">
+  <meta property="og:url" content="https://nullstacks.github.io/temp-mail-extension/install.html">
+  <meta property="og:image" content="https://nullstacks.github.io/temp-mail-extension/art/install-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Installation guide with Chrome and Brave logos.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Install TempMail on Chrome or Brave">
+  <meta name="twitter:description" content="Install TempMail from its GitHub release, load the unpacked extension in Chrome or Brave, and troubleshoot first launch and updates.">
+  <meta name="twitter:image" content="https://nullstacks.github.io/temp-mail-extension/art/install-share.jpg">
+  <meta name="twitter:image:alt" content="Installation guide with Chrome and Brave logos.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://nullstacks.github.io/temp-mail-extension/install.html#page",
+      "name": "Install TempMail on Chrome or Brave",
+      "url": "https://nullstacks.github.io/temp-mail-extension/install.html",
+      "description": "Install TempMail from its GitHub release, load the unpacked extension in Chrome or Brave, and troubleshoot first launch and updates.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://nullstacks.github.io/temp-mail-extension/#site"
+      },
+      "about": {
+        "@id": "https://nullstacks.github.io/temp-mail-extension/#app"
+      }
+    }
+  ]
+}
+  </script>
+  <link rel="icon" href="art/tempmail.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="enhancements.css">
+  <link rel="stylesheet" href="guide.css">
+  <script src="guide.js" defer></script>
+  <script src="enhancements.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="brand" href="./"><img src="art/tempmail.png" width="28" height="28" alt="">TempMail</a>
+    <nav class="guide-nav" aria-label="Main navigation"><a href="./">Overview</a><a class="pill secondary" href="#setup">Setup</a></nav>
+  </header>
+  <main id="main">
+    <section class="install-hero wide" data-trail-scene aria-labelledby="guide-title">
+      <canvas class="cta-drawing" aria-hidden="true"></canvas>
+      <span class="crumb"><span class="browser-marks" aria-hidden="true"><img src="art/chrome-mark.png" width="16" height="16" alt=""><img src="art/brave-mark.png" width="16" height="16" alt=""></span>For Chrome and Brave</span>
+      <h1 id="guide-title">Install TempMail.</h1>
+      <p>Download the ZIP and load it as an unpacked extension in your desktop browser.</p>
+      <div class="actions"><a class="pill primary" data-trail-anchor href="https://github.com/nullstacks/temp-mail-extension/releases/download/v1.5.2/tempmail-v1.5.2.zip">Download extension <span aria-hidden="true">↓</span></a></div>
+      <img class="guide-art" src="art/airmail-meadow.webp" width="1560" height="1040" alt="">
+    </section>
+    <div class="guide-layout wrap">
+      <nav class="guide-toc" aria-label="On this page">
+        <a href="#setup">Install the extension</a><a href="#first-use">First use</a><a href="#update">Updates</a><a href="#troubleshoot">Troubleshooting</a>
+      </nav>
+      <div class="guide-body">
+        <section id="setup" aria-labelledby="setup-title">
+          <h2 id="setup-title">Install the extension</h2>
+          <ol role="list">
+            <li><h3>Download and extract</h3><p>Get the ZIP from <a href="https://github.com/nullstacks/temp-mail-extension/releases/latest">GitHub Releases</a> and extract it into a folder you’ll keep.</p></li>
+            <li>
+              <h3>Open your browser’s Extensions page</h3>
+              <p>Paste the address into the address bar and turn on <b>Developer mode</b>.</p>
+              <div>
+                <div class="browser-picker" role="group" aria-label="Choose your browser" hidden>
+                  <button type="button" data-browser="chrome" aria-pressed="true"><img src="art/chrome-mark.png" alt="" width="17" height="17">Chrome</button>
+                  <button type="button" data-browser="brave" aria-pressed="false"><img src="art/brave-mark.png" alt="" width="17" height="17">Brave</button>
+                </div>
+                <div class="browser-value"><code data-browser-url>chrome://extensions</code><code data-static-browser>brave://extensions</code><button class="clipboard-action" type="button" hidden>Copy address</button><span class="sr-only" role="status" data-clipboard-status></span></div>
+              </div>
+            </li>
+            <li><h3>Load the folder</h3><p>Choose <b>Load unpacked</b>, then select the folder that directly contains <code>manifest.json</code>.</p></li>
+          </ol>
+        </section>
+        <section id="first-use" aria-labelledby="first-title">
+          <h2 id="first-title">First use</h2>
+          <p>Open the browser’s Extensions menu and pin TempMail for quick access.</p>
+          <p>Open TempMail from the toolbar and copy the address. Test with a message to that address or use Autofill in a signup form.</p>
+        </section>
+        <section id="update" aria-labelledby="update-title">
+          <h2 id="update-title">Update or remove it</h2>
+          <p>Download the latest ZIP and extract the new files into the existing extension folder. Then open the Extensions page and click the reload icon on TempMail.</p>
+          <p>To uninstall it, choose <b>Remove</b> on its extension card.</p>
+        </section>
+        <section id="troubleshoot" aria-labelledby="help-title">
+          <h2 id="help-title">Troubleshooting</h2>
+          <details><summary>Chrome or Brave says manifest.json is missing</summary><p>Make sure you extracted the ZIP and selected the folder that directly contains <code>manifest.json</code>.</p></details>
+          <details><summary>The popup isn’t where I expect it</summary><p>Open the Extensions menu and pin TempMail. If the inbox is paused, click Resume or refresh manually.</p></details>
+          <div class="back-links"><a href="https://github.com/nullstacks/temp-mail-extension/blob/main/INSTALL.md">Installation reference on GitHub</a><a href="https://github.com/nullstacks/temp-mail-extension/issues">Report a problem</a></div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="footer wrap guide-footer">
+    <a class="brand" href="./"><img src="art/tempmail.png" width="25" height="25" alt="">TempMail</a>
+    <nav aria-label="Footer navigation"><a href="./">Overview</a><a href="https://github.com/nullstacks/temp-mail-extension">GitHub</a></nav>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f7ee">
+  <meta name="description" content="Get a disposable email address in Chrome or Brave. Autofill signup forms, read messages from the toolbar, and copy verification codes in one click.">
+  <title>TempMail | Disposable Email for Chrome and Brave</title>
+  <link rel="canonical" href="https://nullstacks.github.io/temp-mail-extension/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TempMail">
+  <meta property="og:title" content="TempMail | Disposable Email for Chrome and Brave">
+  <meta property="og:description" content="Get a disposable email address in Chrome or Brave. Autofill signup forms, read messages from the toolbar, and copy verification codes in one click.">
+  <meta property="og:url" content="https://nullstacks.github.io/temp-mail-extension/">
+  <meta property="og:image" content="https://nullstacks.github.io/temp-mail-extension/art/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TempMail landing page with a screenshot of the extension.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TempMail | Disposable Email for Chrome and Brave">
+  <meta name="twitter:description" content="Get a disposable email address in Chrome or Brave. Autofill signup forms, read messages from the toolbar, and copy verification codes in one click.">
+  <meta name="twitter:image" content="https://nullstacks.github.io/temp-mail-extension/art/share.jpg">
+  <meta name="twitter:image:alt" content="TempMail landing page with a screenshot of the extension.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://nullstacks.github.io/temp-mail-extension/#site",
+      "url": "https://nullstacks.github.io/temp-mail-extension/",
+      "name": "TempMail",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://nullstacks.github.io/temp-mail-extension/#app"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://nullstacks.github.io/temp-mail-extension/#app",
+      "name": "TempMail",
+      "url": "https://nullstacks.github.io/temp-mail-extension/",
+      "description": "Get a disposable email address in Chrome or Brave. Autofill signup forms, read messages from the toolbar, and copy verification codes in one click.",
+      "applicationCategory": "BrowserApplication",
+      "softwareRequirements": "Desktop Chrome or Brave",
+      "softwareVersion": "1.5.2",
+      "installUrl": "https://github.com/nullstacks/temp-mail-extension/releases/latest",
+      "sameAs": "https://github.com/nullstacks/temp-mail-extension"
+    }
+  ]
+}
+  </script>
+  <link rel="icon" type="image/png" href="art/tempmail.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="enhancements.css">
+  <script src="script.js" defer></script>
+  <script src="enhancements.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="brand" href="./"><img src="art/tempmail.png" width="27" height="27" alt="">TempMail</a>
+    <nav aria-label="Main navigation">
+      <a href="#tour">How it works</a>
+      <a href="#questions">FAQ</a>
+      <a class="pill nav-install" href="install.html">Install guide</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="intro wrap" data-trail-scene aria-labelledby="hero-title">
+      <canvas class="cta-drawing" aria-hidden="true"></canvas>
+      <span class="browser-note"><span class="browser-marks" aria-hidden="true"><img src="art/chrome-mark.png" width="16" height="16" alt=""><img src="art/brave-mark.png" width="16" height="16" alt=""></span>For Chrome and Brave</span>
+      <h1 id="hero-title">An inbox for the<br><span>one-time stuff.</span></h1>
+      <p>Get a disposable address, autofill the form, and copy the verification code from your browser toolbar.</p>
+      <div class="actions">
+        <a class="pill primary" data-trail-anchor href="https://github.com/nullstacks/temp-mail-extension/releases/download/v1.5.2/tempmail-v1.5.2.zip">Download extension <span aria-hidden="true">↓</span></a>
+        <a class="pill secondary" href="https://github.com/nullstacks/temp-mail-extension">View on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="stage wide pet-stage" id="tour" aria-labelledby="tour-title">
+      <div class="pet-lane" data-extra-pets="parcel express stamp"></div>
+      <div class="stage-product">
+        <div class="postcard">
+          <div class="stamp" hidden><canvas data-pet width="24" height="24" aria-hidden="true"></canvas></div>
+          <h2 id="tour-title">Try a sample inbox.</h2>
+          <p>Follow a signup from an address to a verification code.</p>
+          <div class="demo" data-demo hidden>
+            <div class="demo-controls" role="group" aria-label="Inbox preview">
+              <button type="button" data-preview="address" aria-pressed="true">Address</button>
+              <button type="button" data-preview="inbox" aria-pressed="false">Inbox</button>
+              <button type="button" data-preview="settings" aria-pressed="false">Settings</button>
+            </div>
+            <div class="demo-output">
+              <button class="copy" type="button" data-copy>Copy sample address</button>
+              <span class="sr-only" data-copy-status role="status"></span>
+            </div>
+          </div>
+        </div>
+        <figure class="product-window">
+          <figcaption>
+            <span aria-hidden="true" class="window-lights"><i></i><i></i><i></i></span>
+            <span>Extension preview</span>
+          </figcaption>
+          <div class="screen">
+            <img data-demo-image src="art/screenshot-popup.png" width="380" height="420" alt="TempMail popup showing a disposable address, Autofill button, and an empty inbox." fetchpriority="high">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="workflow wrap" aria-labelledby="workflow-title">
+      <div class="section-lead">
+        <h2 id="workflow-title">From address to code.</h2>
+        <p>Stay on the page you’re signing up for.</p>
+      </div>
+      <ol class="route" role="list">
+        <li><span class="route-icon route-address"><img src="art/address.png" width="16" height="16" alt=""></span><h3>Get an address</h3><p>Your address stays the same until you choose New. Switch back to a saved address whenever you need it.</p></li>
+        <li><span class="route-icon route-fill"><img src="art/autofill.png" width="16" height="16" alt=""></span><h3>Fill the form</h3><p>Use Autofill in the popup or the button beside the email field. Shift-click the button to fill the whole form.</p></li>
+        <li><span class="route-icon route-code"><img src="art/code.png" width="16" height="16" alt=""></span><h3>Copy the code</h3><p>Read incoming mail from the toolbar. When TempMail detects a verification code, copy it with one click.</p></li>
+      </ol>
+    </section>
+
+    <section class="providers wrap" aria-labelledby="provider-title">
+      <div>
+        <h2 id="provider-title">Pick where mail lands.</h2>
+        <p>Start with Catchmail or temp.tf. Connect your own Gmail if you want to use aliases on an existing inbox.</p>
+      </div>
+      <dl>
+        <div><dt>Catchmail</dt><dd>Disposable inboxes. You can also use a domain you’ve set up with Catchmail.</dd></div>
+        <div><dt>temp.tf</dt><dd>Disposable addresses with Gmail, Outlook, and Hotmail options.</dd></div>
+        <div><dt>MyGmail</dt><dd>Gmail plus aliases and dot variants through your own MailAPI account.</dd></div>
+      </dl>
+    </section>
+
+    <section class="feature-notes wrap" aria-labelledby="feature-notes-title">
+      <h2 id="feature-notes-title">An inbox that fits the job.</h2>
+      <ul role="list">
+        <li><h3>Keep an address handy</h3><p>Switch back to an address you’ve already used from the address history.</p></li>
+        <li><h3>Pause automatic checks</h3><p>Pause polling and desktop notifications. Refresh manually whenever you want to check.</p></li>
+        <li><h3>Open mail on your terms</h3><p>Message HTML opens in a sandbox, and remote images stay blocked until you choose to load them.</p></li>
+      </ul>
+    </section>
+
+    <section class="install wrap" id="install" aria-labelledby="install-title">
+      <div class="section-lead">
+        <h2 id="install-title">Install in three steps.</h2>
+        <a href="install.html">Read the install guide <span aria-hidden="true">↗</span></a>
+      </div>
+      <ol>
+        <li><h3>Download and unzip</h3><p>Grab the ZIP from <a href="https://github.com/nullstacks/temp-mail-extension/releases/latest">GitHub Releases</a> and extract it.</p></li>
+        <li><h3>Open Extensions</h3><p>Go to <code>chrome://extensions</code> or <code>brave://extensions</code> and enable Developer mode.</p></li>
+        <li><h3>Load the folder</h3><p>Choose <b>Load unpacked</b> and select the folder containing <code>manifest.json</code>.</p></li>
+      </ol>
+    </section>
+
+    <section class="questions wrap" id="questions" aria-labelledby="questions-title">
+      <h2 id="questions-title">Good to know.</h2>
+      <div class="answers">
+        <details name="faq"><summary>Do I need an account?</summary><p>Catchmail and temp.tf work without an account or API key. MyGmail requires a MailAPI account and key.</p></details>
+        <details name="faq"><summary>Can I pause inbox checks?</summary><p>Yes. Pause stops automatic polling and notifications. You can refresh manually or resume automatic checks from the popup.</p></details>
+        <details name="faq"><summary>How does TempMail display email?</summary><p>HTML mail opens in a sandboxed viewer, and remote images stay blocked until you choose to load them.</p></details>
+      </div>
+    </section>
+
+    <section class="closing" data-trail-scene aria-labelledby="closing-title">
+      <canvas class="cta-drawing" aria-hidden="true"></canvas>
+      <div class="closing-inner">
+        <h2 id="closing-title">Your next one-time inbox.</h2>
+        <a class="pill primary" data-trail-anchor href="https://github.com/nullstacks/temp-mail-extension/releases/download/v1.5.2/tempmail-v1.5.2.zip">Download extension <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <a class="brand" href="./"><img src="art/tempmail.png" width="24" height="24" alt="">TempMail</a>
+    <nav aria-label="Footer navigation"><a href="https://github.com/nullstacks/temp-mail-extension">GitHub</a><a href="https://github.com/nullstacks/temp-mail-extension/releases">Releases</a><a href="https://github.com/nullstacks/temp-mail-extension/issues">Issues</a></nav>
+  </footer>
+</body>
+</html>
