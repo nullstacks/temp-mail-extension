@@ -12,7 +12,7 @@
 [![Version](https://img.shields.io/badge/version-1.5.2-4f46e5)](#recent-changes)
 [![No dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)](#requirements)
 
-**[Install](INSTALL.md)** · **[Features](#features)** · **[Screenshots](#screenshots)** · **[Releases](https://github.com/nullstacks/temp-mail-extension/releases)**
+**[Website](https://tempmailext.pages.dev/)** · **[Install](INSTALL.md)** · **[Features](#features)** · **[Screenshots](#screenshots)** · **[Releases](https://github.com/nullstacks/temp-mail-extension/releases)**
 
 </div>
 
